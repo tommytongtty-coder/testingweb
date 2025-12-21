@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\aatom\\Documents\\GitHub\\test\\MyApi\\MyApi.csproj": {}
+    "C:\\Users\\aatom\\Documents\\GitHub\\testingweb\\MyApi\\MyApi.csproj": {}
   },
   "projects": {
-    "C:\\Users\\aatom\\Documents\\GitHub\\test\\MyApi\\MyApi.csproj": {
+    "C:\\Users\\aatom\\Documents\\GitHub\\testingweb\\MyApi\\MyApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\aatom\\Documents\\GitHub\\test\\MyApi\\MyApi.csproj",
+        "projectUniqueName": "C:\\Users\\aatom\\Documents\\GitHub\\testingweb\\MyApi\\MyApi.csproj",
         "projectName": "MyApi",
-        "projectPath": "C:\\Users\\aatom\\Documents\\GitHub\\test\\MyApi\\MyApi.csproj",
+        "projectPath": "C:\\Users\\aatom\\Documents\\GitHub\\testingweb\\MyApi\\MyApi.csproj",
         "packagesPath": "C:\\Users\\aatom\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\aatom\\Documents\\GitHub\\test\\MyApi\\obj\\",
+        "outputPath": "C:\\Users\\aatom\\Documents\\GitHub\\testingweb\\MyApi\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\aatom\\AppData\\Roaming\\NuGet\\NuGet.Config"
